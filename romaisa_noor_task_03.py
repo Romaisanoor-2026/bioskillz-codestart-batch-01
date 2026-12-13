@@ -297,3 +297,5 @@ for nucleotide in sequence.upper():
     if nucleotide in "GC":
         GC_content += 1 
 print(f"GC content: {GC_content / len(sequence) * 100:.1f}%")
+
+
